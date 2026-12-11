@@ -1,47 +1,62 @@
-# DevKit
-A collection of simple and useful developer tools built with Python.
-
 # DevKit 🛠️
 
-A collection of simple and useful developer tools built with Python.
+**A simple collection of useful developer utilities built with Python.**
 
-## Features
+DevKit brings everyday development tools together in one lightweight command-line application. No external dependencies required.
 
-- JSON Formatter
-- Base64 Encoder / Decoder
-- URL Encoder / Decoder
-- Text Converter
-- SHA-256 File Hash Generator
-- UUID Generator
+## ✨ Features
 
-## Requirements
+- **JSON Formatter** – Format and validate JSON data.
+- **Base64 Encoder/Decoder** – Encode and decode Base64 text.
+- **URL Encoder/Decoder** – Encode and decode URL text.
+- **Text Converter** – Convert text to uppercase, lowercase, title case, or reverse.
+- **SHA-256 Hash Generator** – Generate SHA-256 hashes for files.
+- **UUID Generator** – Generate unique identifiers.
+
+## 🚀 Getting Started
+
+### Requirements
 
 - Python 3.8 or newer
+- Git (optional, for cloning)
 
-## Installation
+### Installation
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/khatarnakinsan/DevKit
+git clone https://github.com/khatarnakinsan/DevKit.git
 ```
 
-Navigate into the project:
+Navigate to the project directory:
 
 ```bash
 cd DevKit
 ```
 
-Run the application:
+### Run DevKit
 
 ```bash
 python main.py
 ```
 
-## Dependencies
+On some Windows installations, you may need:
 
-No external dependencies required.
+```bash
+py main.py
+```
 
-## License
+## 📁 Project Structure
 
-MIT License (add a LICENSE file before using this section).
+```text
+DevKit/
+├── main.py
+├── README.md
+├── LICENSE
+└── .gitignore
+```
+
+## 🧰 Technologies Used
+
+- Python
+- Python Standard
